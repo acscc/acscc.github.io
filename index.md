@@ -13,9 +13,9 @@ The complexity school feature lectures, tutorials, and panel discussions by rese
 - **April 19<sup>th</sup> to April 23<sup>th</sup> 2027**
 
 ## Applications:
-- Opening of Application: November, 2026
-- Closing of Application: January, 2027
-- Notification of Acceptance: February, 2027
+- Opening of Application: 16 November, 2026
+- Closing of Application: 24 January, 2027
+- Notification of Acceptance: 1 February, 2027
 
 ## Contact
 
